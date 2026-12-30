@@ -1,0 +1,3 @@
+NOVA VPN LARP V2
+100 emplacements, recherche, IP de démonstration entièrement affichée.
+Ce projet n'est PAS un VPN réel : il n'établit aucun tunnel et ne change pas l'IP publique. Un vrai VPN exige des serveurs, un protocole VPN et une app native avec les capacités réseau iOS appropriées. Déposer les fichiers à la racine du dépôt GitHub puis activer Settings > Pages > Deploy from a branch > main > /(root).
